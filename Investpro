@@ -1,0 +1,81 @@
+index.html<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Investpro | Smart Investment Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">Investpro</div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="btn">Get Started</button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Grow Your Wealth Smarter 🚀</h1>
+    <p>Investpro helps you track, analyze and grow your investments with modern tools.</p>
+    <button class="btn-primary">Launch Dashboard</button>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="features">
+    <div class="card">
+      <h3>📊 Analytics</h3>
+      <p>Real-time investment insights.</p>
+    </div>
+
+    <div class="card">
+      <h3>💰 Portfolio</h3>
+      <p>Track your assets in one place.</p>
+    </div>
+
+    <div class="card">
+      <h3>🔒 Secure</h3>
+      <p>Bank-level encryption system.</p>
+    </div>
+  </section>
+
+  <!-- DASHBOARD PREVIEW -->
+  <section id="dashboard" class="dashboard">
+    <h2>Live Dashboard Preview</h2>
+
+    <div class="stats">
+      <div class="box">
+        <h3 id="balance">$12,450</h3>
+        <p>Total Balance</p>
+      </div>
+
+      <div class="box">
+        <h3 id="profit">+8.4%</h3>
+        <p>Monthly Growth</p>
+      </div>
+
+      <div class="box">
+        <h3 id="investments">5</h3>
+        <p>Active Investments</p>
+      </div>
+    </div>
+
+    <button onclick="updateData()" class="btn-primary">
+      Refresh Data
+    </button>
+  </section>
+
+  <!-- CONTACT -->
+  <footer id="contact">
+    <p>© 2026 Investpro. Built for modern investors.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
